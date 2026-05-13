@@ -1,0 +1,1 @@
+I bear a name that has remained relevant for over 3,000 years: from ancient kings to modern times, it has always symbolized strength and wisdom, while sounding equally noble in almost all languages ​​of the world.
